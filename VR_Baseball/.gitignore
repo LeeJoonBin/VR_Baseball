@@ -75,5 +75,5 @@ crashlytics-build.properties
 /[Aa]ssets/[Ss]treamingAssets/aa/*
 
 # Imports Assets
-/[Ii]mports/
-/[Ii]mports/.meta
+/[Aa]ssets/[Ii]mports/
+/[Aa]ssets/[Ii]mports.meta
