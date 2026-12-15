@@ -11,7 +11,7 @@ public class BatSpawner : MonoBehaviour
     [SerializeField] private bool _respawnOnStart;
     [SerializeField] private bool _floatUntilGrabbed;
     
-    private Rigidbody rb;
+    private Rigidbody _rb;
     private XRGrabInteractable _grabInteractable;
 
     private void Awake() => CacheComponents();
@@ -41,22 +41,22 @@ public class BatSpawner : MonoBehaviour
                 _grabInteractable.interactionManager.SelectExit(interactor, _grabInteractable);
             }
         }
-        rb.linearVelocity = Vector3.zero;
-        rb.angularVelocity = Vector3.zero;
-        rb.isKinematic = _floatUntilGrabbed;
-        rb.useGravity = !_floatUntilGrabbed;
+        _rb.linearVelocity = Vector3.zero;
+        _rb.angularVelocity = Vector3.zero;
+        _rb.isKinematic = _floatUntilGrabbed;
+        _rb.useGravity = !_floatUntilGrabbed;
         
         transform.SetPositionAndRotation(_spawnPoint.position, _spawnPoint.rotation);
     }
     private void CacheComponents()
     {
-        rb = GetComponent<Rigidbody>();
+        _rb = GetComponent<Rigidbody>();
         _grabInteractable = GetComponent<XRGrabInteractable>();
     }
 
     private void OnBatGrabbed(SelectEnterEventArgs args)
     {
-        rb.isKinematic = false;
-        rb.useGravity = true;
+        _rb.isKinematic = false;
+        _rb.useGravity = true;
     }
 }
