@@ -5,9 +5,14 @@ EditorBuildSettings:
   m_ObjectHideFlags: 0
   serializedVersion: 2
   m_Scenes:
-  - enabled: 1
+  - enabled: 0
     path: Assets/Scenes/SampleScene.unity
     guid: 99c9720ab356a0642a771bea13969a05
+  - enabled: 1
+    path: Assets/Scenes/BattingCage.unity
+    guid: 56eae9027718df446b5c1612603aa91d
   m_configObjects:
     com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 052faaac586de48259a63d0c4782560b, type: 3}
+    com.unity.xr.management.loader_settings: {fileID: 11400000, guid: ef21f79ee8fcf114f92d145e3e0b4ba8, type: 2}
+    com.unity.xr.openxr.settings4: {fileID: 11400000, guid: 7091806cd0b165d4b85231c32ffd0f73, type: 2}
   m_UseUCBPForAssetBundles: 0
